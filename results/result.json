@@ -1,0 +1,16 @@
+{
+ "name": "gen_dcgan",
+ "group": "GEN",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged",
+ "metric": "FD",
+ "value": 1.5041,
+ "chance": 584.4213,
+ "first10_loss": 3.81504,
+ "last10_loss": 3.58491,
+ "gpu_h": 0.161,
+ "gpu": "1",
+ "date": "2026-12-14 08:32",
+ "notes": "steps 10000/10000, FD curve [3.5, 1.7, 1.5, 1.5]"
+}
